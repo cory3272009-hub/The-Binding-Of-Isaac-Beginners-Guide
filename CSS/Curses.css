@@ -1,0 +1,152 @@
+title {
+    background-color: #6F4E37;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #5C4033;
+    background-image: linear-gradient(
+        to bottom,
+        #76513D,
+        #5C4033
+    );
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 3px solid #D2B48C;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #35241D;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.banner {
+    width: 100%;
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.logo {
+    width: 230px;
+    height: auto;
+}
+
+.banner h1 {
+    font-size: 36px;
+    color: white;
+}
+
+nav {
+    background-color: #35241D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #FFB52E;
+}
+
+.back {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 80px;
+    height: auto;
+}
+
+.titleinfo {
+    color: white;
+    font-family: Times;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: left;
+    margin: 30px;
+    border-bottom: 1px solid black;
+}
+
+.textinfo {
+    color: #F5E6D3;
+    max-width: 2500px;
+    margin: 30px;
+    font-size: 14px;
+    text-align: left;
+}
+
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: #593727;
+    color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-align: left;
+    border: 2px solid #352018;
+}
+
+th {
+    background-color: #43271D;
+    color: #E6D5C9;
+    font-weight: bold;
+    padding: 10px;
+    border: 2px solid #352018;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    border: 2px solid #38241B;
+    vertical-align: middle;
+}
+
+tr {
+    background-color: #593727;
+}
+
+td:first-child {
+    color: #FFAE35;
+    font-weight: bold;
+}
+
+td:nth-child(2) {
+    color: #BDA99D;
+    text-align: center;
+}
+
+td img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+td a {
+    color: #FFAE35;
+    text-decoration: none;
+}
